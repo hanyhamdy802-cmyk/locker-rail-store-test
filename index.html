@@ -479,6 +479,14 @@ body.view-rail .toast{bottom:calc(150px + max(env(safe-area-inset-bottom,0px),va
  .pv-info{padding:16px}.pv-info h1{font-size:23px}
  .admin-tabs{grid-template-columns:repeat(3,1fr)}
 }
+@media(max-width:430px){
+  .current-card{gap:8px;padding:6px 10px 6px 6px}
+  .cc-open{column-gap:5px}
+  .cc-name{font-size:14px}
+  .cc-size{font-size:9.5px;padding:1px 5px}
+  .order-now{font-size:14px;padding:0 12px;gap:5px}
+  .order-now svg{width:15px;height:15px}
+}
 @media(max-width:380px){.cc-name{font-size:14.5px}.cc-price{font-size:15.5px}.cc-size{font-size:10px;padding:1px 6px}.order-now{font-size:13.5px;padding:0 11px}.current-card{gap:8px;padding-inline-start:10px}.rail-links{gap:6px}.rail-links button{font-size:12px;gap:5px}.rail-links .owner-btn{flex-basis:46px;width:46px}}
 @media(max-height:760px){
  .rail-bottom{padding-bottom:calc(8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
